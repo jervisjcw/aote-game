@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>凹特GAME · 独立游戏工作室官网</title>
+<link rel="icon" type="image/png" href="mark.png">
+<meta name="description" content="凹特GAME 独立游戏工作室官方网站：一起放烟花、分你一块地、欧皇开蚌研究所、我的云端航线等作品介绍与玩家服务。">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0b0e17;--card:#141a2b;--line:#232c47;--txt:#eef1f8;--mut:#9aa6c2;--gold:#f5c86b;--teal:#4fe3c1;--vio:#8b7bff}
+body{background:var(--bg);color:var(--txt);font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(11,14,23,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:9}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:1px}
+.mark{width:44px;height:44px;object-fit:contain}
+.hero-logo{width:min(400px,78vw);height:auto;display:block;margin:26px auto 6px;filter:drop-shadow(0 12px 32px rgba(98,64,255,.45))}
+.logo small{display:block;font-size:11px;color:var(--mut);font-weight:400;letter-spacing:3px}
+.menu{display:flex;gap:26px;color:var(--mut);font-size:15px}
+.menu a:hover{color:var(--gold)}
+.hero{padding:84px 0 64px;text-align:center;background:radial-gradient(640px 320px at 50% -60px,rgba(139,123,255,.35),transparent 70%),radial-gradient(520px 260px at 82% 0,rgba(79,227,193,.18),transparent 70%),radial-gradient(520px 260px at 15% 10%,rgba(245,200,107,.16),transparent 70%)}
+.hero .badge{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--teal);border-radius:999px;padding:5px 16px;font-size:13px;letter-spacing:2px}
+.hero h1{font-size:clamp(38px,7vw,64px);line-height:1.2;margin:22px 0 14px;font-weight:900}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#b79cff,#5db9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:640px;margin:0 auto;font-size:17px}
+.stats{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:36px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 26px;min-width:140px}
+.stat b{font-size:26px;color:var(--gold);display:block;line-height:1.2}
+.stat span{color:var(--mut);font-size:13px}
+section{padding:56px 0 8px}
+h2{font-size:28px;font-weight:800;margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.game{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .2s,border-color .2s}
+.game:hover{transform:translateY(-4px);border-color:var(--gold)}
+.game .ico{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:28px;margin-bottom:16px}
+.game h3{font-size:19px;margin-bottom:6px}
+.game p{color:var(--mut);font-size:14px;min-height:66px}
+.tag{display:inline-block;font-size:12px;border-radius:999px;padding:3px 12px;margin-top:12px;border:1px solid var(--line);color:var(--mut)}
+.tag.on{color:var(--teal);border-color:rgba(79,227,193,.45)}
+.tag.soon{color:var(--gold);border-color:rgba(245,200,107,.45)}
+.about{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;color:var(--mut)}
+.about b{color:var(--txt)}
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+.value{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.value h3{font-size:17px;margin-bottom:6px;color:var(--gold)}
+.value p{color:var(--mut);font-size:14px}
+.contact{background:linear-gradient(135deg,rgba(245,200,107,.14),rgba(139,123,255,.14));border:1px solid var(--line);border-radius:20px;padding:32px;text-align:center}
+.contact p{color:var(--mut)}
+footer{margin-top:72px;border-top:1px solid var(--line);padding:32px 0 44px;color:var(--mut);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot a:hover{color:var(--gold)}
+@media(max-width:640px){.menu{display:none}.hero{padding:56px 0 44px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="./"><img class="mark" src="mark.png" alt="凹特GAME标志"><span>凹特GAME<small>AOTE GAME STUDIO</small></span></a>
+  <nav class="menu"><a href="#games">游戏作品</a><a href="#about">关于我们</a><a href="#contact">联系我们</a><a href="privacy.html">隐私政策</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <span class="badge">独立游戏工作室</span>
+  <img class="hero-logo" src="logo.png" alt="凹特GAME">
+  <h1>把小小的快乐<br>做成<em>认真的游戏</em></h1>
+  <p>凹特GAME 专注治愈、休闲与仪式感玩法：放一场烟花、种一块地、开一只蚌、飞一条航线。每一款作品，都想陪你把平凡的一天过得闪闪发光。</p>
+  <div class="stats">
+    <div class="stat"><b>10+</b><span>上线及在研作品</span></div>
+    <div class="stat"><b>3D</b><span>沉浸式场景呈现</span></div>
+    <div class="stat"><b>每日</b><span>持续更新与运营</span></div>
+  </div>
+</div></div>
+
+<section id="games"><div class="wrap">
+  <h2>游戏作品</h2>
+  <p class="sub">以下为凹特GAME 出品及在研作品，状态以各平台实际发布情况为准。</p>
+  <div class="grid">
+    <div class="game"><div class="ico" style="background:linear-gradient(135deg,#3b2a6b,#8b7bff)">🎆</div>
+      <h3>一起放烟花</h3><p>3D 全景烟花模拟：选城市、挑烟花、点火升空，把不敢说的话和心愿一起放上夜空，还有盛典冲榜与图鉴收集。</p>
+      <span class="tag soon">筹备上线</span></div>
+    <div class="game"><div class="ico" style="background:linear-gradient(135deg,#14532d,#4fe3c1)">🌱</div>
+      <h3>分你一块地</h3><p>治愈微缩建造：拥有一块谁也拆不掉的地，种花盖房、养宠物、和邻居拼图互访，慢慢把日子过成风景。</p>
+      <span class="tag on">已发布</span></div>
+    <div class="game"><div class="ico" style="background:linear-gradient(135deg,#7c2d12,#f5c86b)">🦪</div>
+      <h3>欧皇开蚌研究所</h3><p>开蚌寻珍的休闲经营：每一只蚌都藏着惊喜，收集稀有珍珠、经营你的研究所，看看今天谁是欧皇。</p>
+      <span class="tag on">已发布</span></div>
+    <div class="game"><div class="ico" style="background:linear-gradient(135deg,#0c3a5c,#38bdf8)">✈️</div>
+      <h3>我的云端航线</h3><p>从你的城市出发，飞向全国数百座城市：看天气、听播报、集航线图鉴，在云端收藏每一次出发。</p>
+      <span class="tag on">已发布</span></div>
+    <div class="game"><div class="ico" style="background:linear-gradient(135deg,#831843,#fb7185)">🎁</div>
+      <h3>放风盲盒</h3><p>不知道去哪玩？开一只旅行盲盒：按心情和节气为你抽一条说走就走的路线，仪式感拉满。</p>
+      <span class="tag on">已发布</span></div>
+    <div class="game"><div class="ico" style="background:linear-gradient(135deg,#134e4a,#2dd4bf)">🍵</div>
+      <h3>我在江南摆茶摊</h3><p>在江南水乡支起小茶摊：煮茶待客、经营小店，把慢生活过成一门热闹的生意。</p>
+      <span class="tag soon">开发中</span></div>
+    <div class="game"><div class="ico" style="background:linear-gradient(135deg,#4a044e,#e879f9)">💎</div>
+      <h3>今天你多稀有</h3><p>每天一道同题：选你的答案，猜大家的选择，揭晓你的稀有度——原来你这么特别。</p>
+      <span class="tag soon">开发中</span></div>
+    <div class="game"><div class="ico" style="background:linear-gradient(135deg,#713f12,#facc15)">✨</div>
+      <h3>更多作品</h3><p>新的治愈小游戏正在路上。凹特GAME 会持续把有趣的想法，做成随手就能玩的快乐。</p>
+      <span class="tag">持续更新</span></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>关于凹特GAME</h2>
+  <p class="sub">一家小而认真的独立游戏工作室。</p>
+  <div class="about">
+    <p><b>凹特GAME</b> 由独立开发者创办，专注于休闲、治愈与仪式感方向的轻量游戏。我们相信，游戏不一定要宏大——一场烟花、一块地、一杯茶，只要做得用心，就能给玩家真实的情绪价值。</p>
+    <p style="margin-top:12px">我们坚持小步快跑、持续迭代：根据玩家反馈不断更新玩法与画面，让每一款作品上线之后依然在生长。</p>
+  </div>
+  <div class="values">
+    <div class="value"><h3>治愈优先</h3><p>不肝不氪、不制造焦虑，让玩家在几分钟里真正放松下来。</p></div>
+    <div class="value"><h3>仪式感拉满</h3><p>开盒、点火、揭晓——每个关键时刻都值得被认真对待。</p></div>
+    <div class="value"><h3>持续更新</h3><p>听玩家的、改自己的，作品上线只是开始，不是结束。</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>联系我们</h2>
+  <p class="sub">玩家反馈、商务合作与媒体联络。</p>
+  <div class="contact">
+    <p>玩家问题与建议，欢迎通过游戏内反馈入口或厂商主页留言与我们联系，我们会认真阅读每一条。</p>
+    <p style="margin-top:8px">商务合作请在留言中注明合作意向，我们将尽快回复。</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap foot">
+  <div>© 2026 凹特GAME · 独立游戏工作室</div>
+  <div><a href="privacy.html">隐私政策</a>　<a href="terms.html">用户协议</a>　<a href="#games">游戏作品</a></div>
+</div></footer>
+</body>
+</html>
